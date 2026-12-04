@@ -9,7 +9,7 @@ Obrigado pelo interesse! Este documento cobre setup, testes, estilo e o checklis
 ### 1. Clone e crie venv
 
 ```bash
-git clone https://github.com/adamgabriel701/Lumina.git
+git clone https://github.com/AdamGabriel1/Lumina.git
 cd Lumina
 python3.11 -m venv .venv
 source .venv/bin/activate
@@ -263,6 +263,6 @@ E sempre:
 
 ## Dúvidas?
 
-- Abra uma [issue](https://github.com/adamgabriel701/Lumina/issues)
+- Abra uma [issue](https://github.com/AdamGabriel1/Lumina/issues)
 - Ou veja o [README principal](../README.md) para visão geral
 - Detalhes técnicos em [Internals](internals/arquitetura.md)

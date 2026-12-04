@@ -290,7 +290,7 @@ version = "0.1.0"
 entry = "main.lm"
 
 [dependencies]
-meu_pacote = "github:adamgabriel701/Lumina"
+meu_pacote = "github:AdamGabriel1/Lumina"
 
 [link]
 libs = ["m", "pthread", "raylib"]

@@ -179,7 +179,7 @@ sudo apt install -y qemu-user
 ## 2. Clone o projeto
 
 ```bash
-git clone https://github.com/adamgabriel701/Lumina.git
+git clone https://github.com/AdamGabriel1/Lumina.git
 cd Lumina
 ```
 
@@ -1490,12 +1490,12 @@ Veja [`LICENSE`](LICENSE).
 
 # 🔗 Links
 
-* **Repositório:** [https://github.com/adamgabriel701/Lumina](https://github.com/adamgabriel701/Lumina)
+* **Repositório:** [https://github.com/AdamGabriel1/Lumina](https://github.com/AdamGabriel1/Lumina)
 * **Documentação:** [`docs/`](docs/README.md)
 * **Changelog:** [`CHANGELOG.md`](CHANGELOG.md)
 * **Exemplos:** [`examples/`](examples/)
 * **Benchmarks:** [`benchmarks/`](benchmarks/)
-* **Issues:** [https://github.com/adamgabriel701/Lumina/issues](https://github.com/adamgabriel701/Lumina/issues)
+* **Issues:** [https://github.com/AdamGabriel1/Lumina/issues](https://github.com/AdamGabriel1/Lumina/issues)
 
 ---
 

@@ -24,7 +24,7 @@ sudo dnf install -y llvm-devel clang gc-devel python3.11
 ## 2. Instalação
 
 ```bash
-git clone https://github.com/adamgabriel701/Lumina.git
+git clone https://github.com/AdamGabriel1/Lumina.git
 cd Lumina
 pip install -e .
 lumina --help

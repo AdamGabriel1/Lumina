@@ -282,8 +282,8 @@ Testes novos:
   — v0.9.x.
 * **Deprecation de `--legacy-slice-copy`** — v0.10.0.
 
-[Unreleased]: https://github.com/adamgabriel701/Lumina/compare/v0.9.0...HEAD
-[0.9.0]: https://github.com/adamgabriel701/Lumina/compare/v0.8.0...v0.9.0
+[Unreleased]: https://github.com/AdamGabriel1/Lumina/compare/v0.9.0...HEAD
+[0.9.0]: https://github.com/AdamGabriel1/Lumina/compare/v0.8.0...v0.9.0
 
 ---
 
@@ -478,8 +478,8 @@ Testes novos:
   documentando o design, alternativas descartadas e fases de
   implementação.
 
-[Unreleased]: https://github.com/adamgabriel701/Lumina/compare/v0.8.0...HEAD
-[0.8.0]: https://github.com/adamgabriel701/Lumina/compare/v0.7.0...v0.8.0
+[Unreleased]: https://github.com/AdamGabriel1/Lumina/compare/v0.8.0...HEAD
+[0.8.0]: https://github.com/AdamGabriel1/Lumina/compare/v0.7.0...v0.8.0
 
 ---
 
@@ -750,8 +750,8 @@ Testes adicionados neste ciclo:
 * Este arquivo agora serve como base para o **parser
   self-hosted** (Sprint 12 da ADR de self-hosting).
 
-[Unreleased]: https://github.com/adamgabriel701/Lumina/compare/v0.7.0...HEAD
-[0.7.0]: https://github.com/adamgabriel701/Lumina/compare/v0.6.0...v0.7.0
+[Unreleased]: https://github.com/AdamGabriel1/Lumina/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/AdamGabriel1/Lumina/compare/v0.6.0...v0.7.0
 
 ---
 
@@ -1314,8 +1314,8 @@ docs/internals/linking.md
   * limitações;
   * arquitetura do projeto.
 
-[Unreleased]: https://github.com/adamgabriel701/Lumina/compare/v0.6.0...HEAD
-[0.6.0]: https://github.com/adamgabriel701/Lumina/compare/v0.5.0-linker...v0.6.0
+[Unreleased]: https://github.com/AdamGabriel1/Lumina/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/AdamGabriel1/Lumina/compare/v0.5.0-linker...v0.6.0
 
 ---
 
@@ -1576,8 +1576,8 @@ As mudanças são agrupadas nas seguintes categorias:
 
 ## Links
 
-* [Repositório](https://github.com/adamgabriel701/Lumina)
-* [Milestone `v0.5.0-linker`](https://github.com/adamgabriel701/Lumina/releases/tag/v0.5.0-linker)
+* [Repositório](https://github.com/AdamGabriel1/Lumina)
+* [Milestone `v0.5.0-linker`](https://github.com/AdamGabriel1/Lumina/releases/tag/v0.5.0-linker)
 
-[Unreleased]: https://github.com/adamgabriel701/Lumina/compare/v0.5.0-linker...HEAD
-[0.5.0-linker]: https://github.com/adamgabriel701/Lumina/releases/tag/v0.5.0-linker
+[Unreleased]: https://github.com/AdamGabriel1/Lumina/compare/v0.5.0-linker...HEAD
+[0.5.0-linker]: https://github.com/AdamGabriel1/Lumina/releases/tag/v0.5.0-linker
